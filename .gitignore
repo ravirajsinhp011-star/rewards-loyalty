@@ -1,0 +1,11 @@
+.env
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+*.pyc
+.venv/
+venv/
+instance/
+.DS_Store
+demo_codes.csv
